@@ -1,0 +1,19 @@
+
+Unity Project Structure
+
+Assets/
+   Scripts/
+   Maps/
+   Characters/
+   Weapons/
+   Vehicles/
+   UI/
+   Audio/
+   Materials/
+   Prefabs/
+
+Scenes/
+   MainMenu
+   IraqMap
+   EgyptMap
+   IranMap
